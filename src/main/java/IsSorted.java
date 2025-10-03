@@ -6,7 +6,23 @@ public class IsSorted {
      * @param arr an int array
      * @return true if arr is sorted (all the numbers are in order). false if arr is not sorted.
      */
-    public boolean checkSort(int[] arr){
-        return false;
+    public boolean checkSort(int[] arr)
+    {
+        int iterator_value = arr[0];
+
+        for(int i : arr)
+        {
+            if(iterator_value > i)
+            {
+                return false;
+            }
+
+            else
+            {
+                iterator_value = i;
+            }
+        }
+
+        return true;
     }
 }
